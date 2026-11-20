@@ -40,7 +40,6 @@
 			this.num_Item2Count = new System.Windows.Forms.NumericUpDown();
 			this.tv_Components2 = new System.Windows.Forms.TreeView();
 			this.pnl_Items2 = new System.Windows.Forms.Panel();
-			this.rb_v1 = new System.Windows.Forms.RadioButton();
 			this.lbl_ApiVersion = new System.Windows.Forms.Label();
 			this.rb_v2 = new System.Windows.Forms.RadioButton();
 			((System.ComponentModel.ISupportInitialize)(this.splitContainer_main)).BeginInit();
@@ -60,7 +59,7 @@
 			this.cb_showListOfComponents.AutoSize = true;
 			this.cb_showListOfComponents.Location = new System.Drawing.Point(350, 12);
 			this.cb_showListOfComponents.Name = "cb_showListOfComponents";
-			this.cb_showListOfComponents.Size = new System.Drawing.Size(212, 24);
+			this.cb_showListOfComponents.Size = new System.Drawing.Size(168, 20);
 			this.cb_showListOfComponents.TabIndex = 10;
 			this.cb_showListOfComponents.Text = "ShowListOfComponents";
 			this.cb_showListOfComponents.UseVisualStyleBackColor = true;
@@ -116,7 +115,7 @@
             0,
             0});
 			this.num_Item1Count.Name = "num_Item1Count";
-			this.num_Item1Count.Size = new System.Drawing.Size(102, 26);
+			this.num_Item1Count.Size = new System.Drawing.Size(102, 22);
 			this.num_Item1Count.TabIndex = 12;
 			this.num_Item1Count.Value = new decimal(new int[] {
             1,
@@ -177,7 +176,7 @@
 			this.lb_Components.Dock = System.Windows.Forms.DockStyle.Fill;
 			this.lb_Components.FormattingEnabled = true;
 			this.lb_Components.HorizontalScrollbar = true;
-			this.lb_Components.ItemHeight = 20;
+			this.lb_Components.ItemHeight = 16;
 			this.lb_Components.Location = new System.Drawing.Point(0, 0);
 			this.lb_Components.Margin = new System.Windows.Forms.Padding(4);
 			this.lb_Components.Name = "lb_Components";
@@ -191,7 +190,7 @@
 			this.pnl_Buildings2.AutoScroll = true;
 			this.pnl_Buildings2.Location = new System.Drawing.Point(15, 55);
 			this.pnl_Buildings2.Name = "pnl_Buildings2";
-			this.pnl_Buildings2.Size = new System.Drawing.Size(425, 85);
+			this.pnl_Buildings2.Size = new System.Drawing.Size(419, 85);
 			this.pnl_Buildings2.TabIndex = 15;
 			// 
 			// num_Item2Count
@@ -208,7 +207,7 @@
             0,
             0});
 			this.num_Item2Count.Name = "num_Item2Count";
-			this.num_Item2Count.Size = new System.Drawing.Size(99, 26);
+			this.num_Item2Count.Size = new System.Drawing.Size(99, 22);
 			this.num_Item2Count.TabIndex = 13;
 			this.num_Item2Count.Value = new decimal(new int[] {
             1,
@@ -226,7 +225,7 @@
 			this.tv_Components2.ItemHeight = 30;
 			this.tv_Components2.Location = new System.Drawing.Point(15, 250);
 			this.tv_Components2.Name = "tv_Components2";
-			this.tv_Components2.Size = new System.Drawing.Size(407, 394);
+			this.tv_Components2.Size = new System.Drawing.Size(401, 394);
 			this.tv_Components2.TabIndex = 12;
 			this.tv_Components2.AfterSelect += new System.Windows.Forms.TreeViewEventHandler(this.tv_Components_AfterSelect);
 			// 
@@ -237,26 +236,15 @@
 			this.pnl_Items2.AutoScroll = true;
 			this.pnl_Items2.Location = new System.Drawing.Point(15, 150);
 			this.pnl_Items2.Name = "pnl_Items2";
-			this.pnl_Items2.Size = new System.Drawing.Size(407, 90);
+			this.pnl_Items2.Size = new System.Drawing.Size(401, 90);
 			this.pnl_Items2.TabIndex = 11;
-			// 
-			// rb_v1
-			// 
-			this.rb_v1.AutoSize = true;
-			this.rb_v1.Location = new System.Drawing.Point(128, 9);
-			this.rb_v1.Name = "rb_v1";
-			this.rb_v1.Size = new System.Drawing.Size(47, 24);
-			this.rb_v1.TabIndex = 16;
-			this.rb_v1.Text = "v1";
-			this.rb_v1.UseVisualStyleBackColor = true;
-			this.rb_v1.CheckedChanged += new System.EventHandler(this.rb_v1_CheckedChanged);
 			// 
 			// lbl_ApiVersion
 			// 
 			this.lbl_ApiVersion.AutoSize = true;
 			this.lbl_ApiVersion.Location = new System.Drawing.Point(28, 10);
 			this.lbl_ApiVersion.Name = "lbl_ApiVersion";
-			this.lbl_ApiVersion.Size = new System.Drawing.Size(99, 20);
+			this.lbl_ApiVersion.Size = new System.Drawing.Size(78, 16);
 			this.lbl_ApiVersion.TabIndex = 14;
 			this.lbl_ApiVersion.Text = "API version:";
 			// 
@@ -264,9 +252,9 @@
 			// 
 			this.rb_v2.AutoSize = true;
 			this.rb_v2.Checked = true;
-			this.rb_v2.Location = new System.Drawing.Point(179, 9);
+			this.rb_v2.Location = new System.Drawing.Point(112, 8);
 			this.rb_v2.Name = "rb_v2";
-			this.rb_v2.Size = new System.Drawing.Size(47, 24);
+			this.rb_v2.Size = new System.Drawing.Size(39, 20);
 			this.rb_v2.TabIndex = 17;
 			this.rb_v2.TabStop = true;
 			this.rb_v2.Text = "v2";
@@ -275,12 +263,11 @@
 			// 
 			// MainForm
 			// 
-			this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+			this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
 			this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
 			this.ClientSize = new System.Drawing.Size(1434, 711);
 			this.Controls.Add(this.rb_v2);
 			this.Controls.Add(this.lbl_ApiVersion);
-			this.Controls.Add(this.rb_v1);
 			this.Controls.Add(this.splitContainer_main);
 			this.Controls.Add(this.cb_showListOfComponents);
 			this.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
@@ -316,7 +303,6 @@
 		private System.Windows.Forms.Panel pnl_Items2;
 		private System.Windows.Forms.Panel pnl_Buildings1;
 		private System.Windows.Forms.Panel pnl_Buildings2;
-		private System.Windows.Forms.RadioButton rb_v1;
 		private System.Windows.Forms.Label lbl_ApiVersion;
 		private System.Windows.Forms.RadioButton rb_v2;
 	}

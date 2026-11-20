@@ -233,8 +233,6 @@ namespace FamilyIslandHelper.Desktop
 				panels[i] = panel;
 			}
 
-			panels = panels.OrderBy(p => GetItem(p).LevelWhenAppears).ToArray();
-
 			for (var i = 0; i < panels.Length; i++)
 			{
 				panels[i].Location = new Point(5 + ((size + 5) * i), 10);
@@ -243,8 +241,6 @@ namespace FamilyIslandHelper.Desktop
 			pnlItems.Controls.Clear();
 			pnlItems.Controls.AddRange(panels);
 			return;
-
-			ProducibleItem GetItem(Control p) => itemHelper.CreateProducibleItem(p.Tag.ToString().Split('_')[0]);
 		}
 
 		private void InitBuildingsPanels(IReadOnlyList<string> buildingsNames, int panelNumber, Control pnlItems)
@@ -369,11 +365,6 @@ namespace FamilyIslandHelper.Desktop
 		private void num_ItemCount_ValueChanged(object sender, EventArgs e)
 		{
 			UpdateInfo();
-		}
-
-		private void rb_v1_CheckedChanged(object sender, EventArgs e)
-		{
-			InitBuildingAndItems(ApiVersion.v1);
 		}
 
 		private void rb_v2_CheckedChanged(object sender, EventArgs e)
