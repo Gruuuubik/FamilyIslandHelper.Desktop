@@ -65,7 +65,7 @@ namespace FamilyIslandHelper.Desktop
 			var imageIndex = GetImageIndex(itemTypeString);
 			var treeNode = new TreeNode(item.Name, imageIndex, imageIndex)
 			{
-				Name = item.GetType().Name
+				Name = item.Id
 			};
 
 			tvComponents.Nodes.Add(treeNode);
@@ -86,10 +86,10 @@ namespace FamilyIslandHelper.Desktop
 					var childComponent = producibleItem.Components[i];
 					var childItem = childComponent.item;
 
-					var imageIndex = GetImageIndex(childItem.GetType().Name);
+					var imageIndex = GetImageIndex(childItem.Id);
 					var treeNode = new TreeNode($"{childItem.Name}({childComponent.count})", imageIndex, imageIndex)
 					{
-						Name = childItem.GetType().Name
+						Name = childItem.Id
 					};
 
 					parentTreeNode.Nodes.Add(treeNode);
